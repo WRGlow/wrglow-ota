@@ -1,13 +1,13 @@
 {
   "product": "WRGlow",
   "chip": "YC1166-M",
-  "version": "1.3.29",
-  "firmwareVersion": "1.3.29",
-  "binUrl": "https://raw.githubusercontent.com/WRGlow/wrglow-ota/main/releases/1.3.29-yc1166m-256k-newremote/fw_v1.3.29.dat",
-  "size": 178312,
+  "version": "1.3.30",
+  "firmwareVersion": "1.3.30",
+  "binUrl": "https://raw.githubusercontent.com/WRGlow/wrglow-ota/main/releases/1.3.30-yc1166m-256k-newremote/fw_v1.3.30.dat",
+  "size": 178720,
   "force": false,
   "channel": "development-test",
   "compatibleProfile": "仅限支持保留 MAC 的安卓 W&R Glow 1.1.14（16）及兼容新版。旧 APP 请取消升级，否则可能覆盖蓝牙地址。仅用于可恢复的 YC1166-M 256KB 新遥控测试板，设置区 0x3F000。",
-  "releaseNote": "请先确认安卓 APP 已升级至 1.1.14（16），旧 APP 和旧固件搭配可能重置 MAC。1.3.29 增加后续 OTA 的断线、超时、越界和地址校验保护，保留 100Hz PWM。首次升级仍由旧固件接收，全程保持供电，重连后核对地址和版本。仅供测试。",
-  "sha256": "f1181996724d39de52ac52cb9473c6120282414d71ec46c05534f3f8c6478eaf"
+  "releaseNote": "升级成功后首次启动会自动点亮四路，即使升级前已关灯。普通重启保留开关和分区状态。保留 100Hz PWM 和 OTA 中断保护。请使用支持保留 MAC 的安卓 1.1.14（16）或兼容新版，升级期间保持供电，重连后核对地址和版本。仅供测试。",
+  "sha256": "8fe09e098208f51b938474b5d76f27d45fce84c5d3177e6ed1383868c24cf066"
 }

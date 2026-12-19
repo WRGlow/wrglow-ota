@@ -1,13 +1,13 @@
 {
   "product": "WRGlow",
   "chip": "YC1166-M",
-  "version": "1.3.32",
-  "firmwareVersion": "1.3.32",
-  "binUrl": "https://raw.githubusercontent.com/WRGlow/wrglow-ota/main/releases/1.3.32-yc1166m-256k-newremote/fw_v1.3.32.dat",
-  "size": 179264,
+  "version": "1.3.33",
+  "firmwareVersion": "1.3.33",
+  "binUrl": "https://raw.githubusercontent.com/WRGlow/wrglow-ota/main/releases/1.3.33-yc1166m-256k-newremote/fw_v1.3.33.dat",
+  "size": 179128,
   "force": false,
-  "channel": "development-test",
-  "compatibleProfile": "仅限支持保留 MAC 的安卓 W&R Glow 1.1.14（16）及兼容新版。旧 APP 请取消升级，否则可能覆盖蓝牙地址。仅用于可恢复的 YC1166-M 256KB 新遥控测试板，设置区 0x3F000。",
-  "releaseNote": "1.3.32 增加 OTA 传输中断电后首次开机点亮四路。须先完整安装本版，再测试下一次升级中断。请使用支持保留 MAC 的安卓 1.1.14（16）或兼容新版，升级时保持供电，重连后核对版本和地址。仅供测试。",
-  "sha256": "c38cfd88c00bd650754fe73989d10fec83e6c70dcf8429ca17156d1ecce3e8ef"
+  "channel": "stable",
+  "compatibleProfile": "YC1166-M 256KB，新版遥控器，设置区 0x3F000。需要支持保留 MAC 的 W&R Glow 1.1.14（16）或兼容新版。",
+  "releaseNote": "仅限 YC1166-M 256KB 新版遥控器控制板，请先更新至支持保留 MAC 的 W&R Glow 1.1.14（16）或更高版本。升级时保持供电，旧版 APP 可能覆盖蓝牙地址。\n1.3.33 修复分区关闭后调光、再按 ON 时四路亮度不一致。更换遥控器无需旧遥控器，上电后 30 秒内先按 OFF，再长按 100% 3 秒对码（快闪 3 次），或长按 Flash IV 3 秒清除全部配对（慢闪 3 次）。",
+  "sha256": "bc14fb57ba69dc6bfc51da429405af6b7f927cffc8c74741cc10744af6e4d724"
 }

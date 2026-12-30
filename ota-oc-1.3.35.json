@@ -1,0 +1,14 @@
+{
+  "product": "WRGlow-OC",
+  "chip": "YC1166-M",
+  "board": "gpio3-fault-pwm0-noadc-256k",
+  "fromVersion": "1.3.34",
+  "firmwareVersion": "1.3.35",
+  "file": "fw_oc_v1.3.35.dat",
+  "sha256": "bb1e67c493ad9ff5169688ac14897fdbe621266197edad41f4fc12fba279512b",
+  "size": 175184,
+  "force": false,
+  "channel": "development-test",
+  "releaseNote": "仅限过流新板。第 7 脚 PWM，第 9 脚过流，第 10 脚空置。旧板禁用。",
+  "compatibleProfile": "仅供 256 KB 过流新板空载测试。请先断开灯具负载，确认第 7 脚为第二路 PWM、第 9 脚接过流信号、第 10 脚空置。原版 1.3.34 无法识别接线。升级后将关闭通用 OTA，再次刷写需要下载器。"
+}

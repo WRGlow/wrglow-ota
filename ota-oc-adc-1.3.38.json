@@ -1,0 +1,15 @@
+{
+  "product": "WRGlow",
+  "chip": "YC1166-M",
+  "version": "1.3.38",
+  "firmwareVersion": "1.3.38",
+  "binUrl": "https://raw.githubusercontent.com/WRGlow/wrglow-ota/main/releases/1.3.38-yc1166m-256k-oc-adc/fw_v1.3.38.dat",
+  "size": 187152,
+  "force": false,
+  "channel": "development-test",
+  "board": "gpio3-fault-pwm0-adc4-256k",
+  "fromVersion": "1.3.34",
+  "compatibleProfile": "仅供已确认接线的 256 KB 过流 + ADC 测试板，7 脚 PWM，9 脚过流，10 脚分压。仅从 1.3.34 测试迁移。旧板或接线未知请取消。1.3.35 至 1.3.37 需下载器。\nOC + ADC test PCB only. Pin 7 PWM, 9 fault, 10 ADC. Only migrate from 1.3.34. Reject old/unknown boards. 1.3.35–37 require a programmer.",
+  "releaseNote": "1.3.38 恢复后续同板型 OTA，保留过流保护和电压上报。仅限空载测试，保持供电。未完成实板验证。\nFuture matching OTA enabled. No-load test only. Keep power on. Hardware validation pending.",
+  "sha256": "33f4c30bcf6f44f250202f5efe6675b21bda992ae16515cb8d2968a2dc897b32"
+}

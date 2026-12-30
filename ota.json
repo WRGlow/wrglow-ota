@@ -1,13 +1,13 @@
 {
   "product": "WRGlow",
   "chip": "YC1166-M",
-  "version": "1.3.34",
-  "firmwareVersion": "1.3.34",
-  "binUrl": "https://raw.githubusercontent.com/WRGlow/wrglow-ota/main/releases/1.3.34-yc1166m-256k-newremote/fw_v1.3.34.dat",
-  "size": 179536,
+  "version": "1.3.35",
+  "firmwareVersion": "1.3.35",
+  "binUrl": "https://raw.githubusercontent.com/WRGlow/wrglow-ota/main/releases/1.3.35-yc1166m-256k-oc/fw_v1.3.35.dat",
+  "size": 175184,
   "force": false,
   "channel": "development-test",
-  "compatibleProfile": "仅限 YC1166-M 256KB 新版遥控器测试板。请使用支持保留蓝牙地址的 W&R Glow 1.1.14（16）或更新版本。",
-  "releaseNote": "1.3.34 测试版。修复上电未校时时误触发零点定时，导致遥控开灯后立即熄灭的问题。保留 30 秒对码窗口及离线倒计时。仅限 YC1166-M 256KB 新版遥控器测试板，请使用 APP 1.1.14（16）或更新版本，升级期间保持供电。",
-  "sha256": "ea0e44e014bfac11aaf264f05a83c8f1d9067a1afa5957959932d2aab216d0ec"
+  "compatibleProfile": "仅限 256KB 过流新板空载测试。第7脚 PWM、第9脚过流、第10脚空置。旧板及不确定板型请取消！过流后请用遥控 ON 复位。升级后须用下载器重刷。\nNew OC test PCB only. Pin 7 PWM, pin 9 fault, pin 10 NC. Disconnect loads. Older boards MUST cancel. Remote ON resets a trip. Further updates require a programmer.",
+  "releaseNote": "仅限过流新板，旧板禁止升级。请用 APP 1.1.14（16）或更新版，断开负载并保持供电。OC test boards only. Old boards must cancel. Use app 1.1.14 (16) or later. Keep power on.",
+  "sha256": "bb1e67c493ad9ff5169688ac14897fdbe621266197edad41f4fc12fba279512b"
 }
